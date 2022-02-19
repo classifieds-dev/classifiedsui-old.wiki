@@ -8,4 +8,12 @@ Instead of dedicated forms the editor will be used to create ads. Removing the s
 
 https://uhf0kayrs4.execute-api.us-east-1.amazonaws.com/pages/create-panel-page
 
+Instead of dedicated search pages druid panel pages will be used to create search experiences like the one below.
+
+https://uhf0kayrs4.execute-api.us-east-1.amazonaws.com/dev-test-virtual-list-flex-v1/character/1011334
+
+
+
+
+
 
